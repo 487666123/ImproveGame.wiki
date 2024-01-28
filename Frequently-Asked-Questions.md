@@ -1,4 +1,4 @@
-In case you encounter some problems while enjoying the enhanced experience, this page might help you.
+In case you encounter some problems while using Quality of Terraria, this page might help you.
 
 ## How to hide infinite buffs?
 In the game, click "Settings" in the lower right corner. Find "Mod Configuration" and open it, choose "Quality of Terraria 更好的体验" on the left, and click "Personal Config" on the right.
