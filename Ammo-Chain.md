@@ -5,9 +5,9 @@ Now let's see how to use it
 ## Management Interface
 The main interface of the UI. Here you can add and apply ammo chains to weapons.
 
-![image](https://github.com/487666123/ImproveGame/assets/35227653/5e801a03-8aa3-49b8-a4cc-71ff91225273)
+![image](https://github.com/487666123/ImproveGame/assets/35227653/737fe220-428e-4699-aab9-c4243f0e9637)
 
-You need to click "**Add Ammo Chain**" to add your first ammunition chain. You can first see [the Edit Interface Introduction](#Edit Interface), and then come back to see how to apply ammo chains after adding them.
+You need to click "**Add Ammo Chain**" to add your first ammo chain. You can first see [the Edit Interface Introduction](#Edit-Interface), and then come back to see how to apply ammo chains after adding them.
 
 After making sure you **have at least one ammo chain**, put the weapon into the weapon slot and click the ammo chain to apply it to the weapon (the premise is that your item must use ammo)
 
@@ -51,7 +51,7 @@ If the queue is too long, drag the scroll bar below. You can also **hold down Sh
 
 After configuring the ammo chain, click "Confirm" to save.
 
-Once you have created your first ammo chain, you can go back to [the Management Interface Introduction](#Management Interface).
+Once you have created your first ammo chain, you can go back to [the Management Interface Introduction](#Management-Interface).
 
 ![recording](https://github.com/487666123/ImproveGame/assets/35227653/3d32df22-7676-47a0-8567-c37b8a31a2bd)
 
@@ -77,7 +77,7 @@ In **the Management Interface**, **middle-click a created ammo chain** to send i
 You can drop this ammo chain to your friends. After they use it, the ammo chain will be directly stored on their computer as a file, and then they can open the UI panel to apply it.
 
 ## Using
-The effect is very obvious. The weapon will use the corresponding ammo according to the queue (the premise is that you have these ammo **in your inventory or large backpack**).
+The effect is very obvious. The weapon will use the corresponding ammo according to the queue (the premise is that you have these ammo **in your inventory or big backpack**).
 
 ![image](https://github.com/487666123/ImproveGame/assets/35227653/a32341b0-07ad-49b0-bc5a-6a725051f201)
 
