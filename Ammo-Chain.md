@@ -85,7 +85,7 @@ Here, the first ammo in my inventory is the golden bullet, so the "Unspecified A
 
 Golden bullets are a bit like ichor bullets, but the ichor bullet sprite is a bit shorter.
 
-![image](https://github.com/487666123/ImproveGame/assets/35227653/1dc0b204-f726-49b2-8648-7ab25c5037d7)
+![d09c14cd_7856487](https://github.com/487666123/ImproveGame/assets/35227653/d1844085-290e-4314-a725-57ed9051e44c)
 
 ### Note
 If everything goes well, it will fire normally as above. But there may be some exceptions:
