@@ -56,3 +56,47 @@ Once you have created your first ammo chain, you can go back to [the Management 
 ![recording](https://github.com/487666123/ImproveGame/assets/35227653/3d32df22-7676-47a0-8567-c37b8a31a2bd)
 
 ## Sharing
+There are two ways to share ammo chains with your friends:
+
+### Sending Files
+Obviously, since ammo chains are stored as files, you can directly send the files to your friends.
+
+![image](https://github.com/487666123/ImproveGame/assets/35227653/add25286-88d1-41d7-b64b-a4de61511cf5)
+
+After clicking the button to open the folder, the files **with the suffix `.ammochain`** are the ammo chain files. Don't send the wrong ones.
+
+### Sending in-game as an item
+For friends who are already playing with you, you can also directly send them the "Ammo Chain" item to transfer it.
+
+In **the Management Interface**, **middle-click a created ammo chain** to send it to your inventory as an item.
+
+(If it is not in the inventory, check the Void Bag and Big Backpack, it may have been automatically stored)
+
+![image](https://github.com/487666123/ImproveGame/assets/35227653/9553c7ef-b611-43a8-a474-3aef01ffff98)
+
+You can drop this ammo chain to your friends. After they use it, the ammo chain will be directly stored on their computer as a file, and then they can open the UI panel to apply it.
+
+## Using
+The effect is very obvious. The weapon will use the corresponding ammo according to the queue (the premise is that you have these ammo **in your inventory or large backpack**).
+
+![image](https://github.com/487666123/ImproveGame/assets/35227653/a32341b0-07ad-49b0-bc5a-6a725051f201)
+
+Here, the first ammo in my inventory is the golden bullet, so the "Unspecified Ammo" will use the golden bullet.
+
+Golden bullets are a bit like ichor bullets, but the ichor bullet sprite is a bit shorter.
+
+![image](https://github.com/487666123/ImproveGame/assets/35227653/1dc0b204-f726-49b2-8648-7ab25c5037d7)
+
+### Note
+If everything goes well, it will fire normally as above. But there may be some exceptions:
+
+- If an ammo does not match the ammo required by the weapon, or if you do not have the ammo, skip the ammo directly.
+- When all the ammo in the chain does not match the ammo required by the weapon, or you do not have any of them, ignore the entire ammo chain (fire directly as vanilla).
+- If an ammo is an unloaded item, skip the ammo directly.
+
+### Mod Compatibility
+Since this mod modifies the way ammo is selected, it will be incompatible with mods that provide the function of "selecting ammo from portable storage such as piggy banks". In other words, either those mods' functions will fail, or Quality of Terraria's will fail.
+
+If you strongly need extra space to store ammo, it is currently recommended to put the ammo in the big backpack. Weapons that use the ammo chain will take ammo from the big backpack in addition to the inventory.
+
+In the future, we will consider adding a "ammo bag" to store ammo exclusively.
