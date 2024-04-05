@@ -72,7 +72,7 @@ In **the Management Interface**, **middle-click a created ammo chain** to send i
 
 (If it is not in the inventory, check the Void Bag and Big Backpack, it may have been automatically stored)
 
-![image](https://github.com/487666123/ImproveGame/assets/35227653/9553c7ef-b611-43a8-a474-3aef01ffff98)
+![image](https://github.com/487666123/ImproveGame/assets/35227653/acdbc195-bf7a-41e1-aeef-05e2de6146d5)
 
 You can drop this ammo chain to your friends. After they use it, the ammo chain will be directly stored on their computer as a file, and then they can open the UI panel to apply it.
 
