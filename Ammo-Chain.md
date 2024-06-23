@@ -25,7 +25,7 @@ Click "**Add Ammo Chain**" or **right-click on any ammo chain** to enter the edi
 
 The top left corner is the ammo chain icon. If you are editing an existing ammo chain, clicking the icon will **directly delete the ammo chain**. Operate with caution.
 
-Click on the large text box in the middle to **rename **the ammo chain.
+Click on the large text box in the middle to **rename** the ammo chain.
 
 Eight colors are provided on the right. Setting colors can help distinguish different ammo chains.
 
@@ -41,7 +41,7 @@ Use the **mouse wheel** to **adjust the quantity of a certain ammo**. If the whe
 
 ![recording](https://github.com/487666123/ImproveGame/assets/35227653/3c5b7d8f-fdc4-4889-9c70-1eeebb3f4f6f)
 
-There is a special type of ammo on the left of the list - **Unspecified Ammo**, which represents the** ammo that the weapon should** use. In other words, select ammo according to the vanilla logic (i.e., first select the ammo in the ammo slot, and if there is none, select the ammo in the inventory).
+There is a special type of ammo on the left of the list - **Unspecified Ammo**, which represents the **ammo that the weapon should** use. In other words, select ammo according to the vanilla logic (i.e., first select the ammo in the ammo slot, and if there is none, select the ammo in the inventory).
 
 ![image](https://github.com/487666123/ImproveGame/assets/35227653/a5b46089-67d0-4aec-b8ca-5880db9fa507)
 
